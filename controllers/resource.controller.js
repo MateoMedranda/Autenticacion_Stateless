@@ -3,6 +3,7 @@ export class ResourceController {
      * Simula un recurso privado del Microservicio Alpha.
      */
     static getAlphaPrivateData(req, res) {
+        throw new Error('Conexión perdida con la BDD');
         res.json({
             microservice: 'Service Alpha',
             status: 'success',
