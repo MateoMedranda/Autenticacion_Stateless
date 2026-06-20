@@ -1,4 +1,4 @@
-require("./instrument");
+import {Sentry} from "./instrument.js";
 import express from 'express';
 import { config } from './config/env.js';
 import authRoutes from './routes/auth.routes.js';
@@ -15,4 +15,4 @@ app.listen(config.PORT, () => {
     console.log(`Server running on http://localhost:${config.PORT}`);
 });
 
-SentryContextManager.setupExpressErrorHandler(app);
+Sentry.setupExpressErrorHandler(app);
